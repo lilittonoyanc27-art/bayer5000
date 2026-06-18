@@ -1,0 +1,6 @@
+{
+  "name": "Aprende Español (Armenian)",
+  "description": "An interactive Spanish learning app with fill-in-the-blank dialogues, interactive word banks, and clickable sentence translations into Armenian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
